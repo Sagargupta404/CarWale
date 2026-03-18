@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "brand": "Toyota",
+    "model": "Corolla",
+    "year": 2021,
+    "price": 18000,
+    "discount": 5,
+    "fuel": "Petrol",
+    "mileage": "15 km/l",
+    "image": "/cars/c1.jpeg"
+  },
+  {
+    "id": 2,
+    "brand": "Honda",
+    "model": "Civic",
+    "year": 2022,
+    "price": 22000,
+    "discount": 7,
+    "fuel": "Diesel",
+    "mileage": "17 km/l",
+    "image": "/cars/c2.jpeg"
+  },
+  {
+    "id": 3,
+    "brand": "Hyundai",
+    "model": "Creta",
+    "year": 2023,
+    "price": 20000,
+    "discount": 10,
+    "fuel": "Petrol",
+    "mileage": "16 km/l",
+    "image": "/cars/c3.jpeg"
+  },
+  {
+    "id": 4,
+    "brand": "Tata",
+    "model": "Nexon",
+    "year": 2022,
+    "price": 16000,
+    "discount": 6,
+    "fuel": "Petrol",
+    "mileage": "14 km/l",
+    "image": "/cars/C4.jpeg"
+  },
+  {
+    "id": 5,
+    "brand": "Kia",
+    "model": "Seltos",
+    "year": 2023,
+    "price": 21000,
+    "discount": 8,
+    "fuel": "Diesel",
+    "mileage": "15 km/l",
+    "image": "/cars/C5.jpeg"
+  },
+  {
+    "id": 6,
+    "brand": "Maruti Suzuki",
+    "model": "Baleno",
+    "year": 2021,
+    "price": 12000,
+    "discount": 5,
+    "fuel": "Petrol",
+    "mileage": "20 km/l",
+    "image": "/cars/c6.jpeg"
+  },
+  {
+    "id": 7,
+    "brand": "Ford",
+    "model": "EcoSport",
+    "year": 2020,
+    "price": 15000,
+    "discount": 9,
+    "fuel": "Petrol",
+    "mileage": "14 km/l",
+    "image": "/cars/c7.jpeg"
+  },
+  {
+    "id": 8,
+    "brand": "Volkswagen",
+    "model": "Polo",
+    "year": 2021,
+    "price": 13000,
+    "discount": 4,
+    "fuel": "Petrol",
+    "mileage": "18 km/l",
+    "image": "/cars/c8.jpeg"
+  },
+  {
+    "id": 9,
+    "brand": "Skoda",
+    "model": "Octavia",
+    "year": 2022,
+    "price": 25000,
+    "discount": 7,
+    "fuel": "Diesel",
+    "mileage": "16 km/l",
+    "image": "/cars/c9.jpeg"
+  },
+  {
+    "id": 10,
+    "brand": "Renault",
+    "model": "Kwid",
+    "year": 2021,
+    "price": 9000,
+    "discount": 3,
+    "fuel": "Petrol",
+    "mileage": "22 km/l",
+    "image": "/cars/c10.jpeg"
+  },
+  {
+    "id": 11,
+    "brand": "Nissan",
+    "model": "Magnite",
+    "year": 2022,
+    "price": 11000,
+    "discount": 6,
+    "fuel": "Petrol",
+    "mileage": "20 km/l",
+    "image": "/cars/c11.jpeg"
+  },
+  {
+    "id": 12,
+    "brand": "MG",
+    "model": "Hector",
+    "year": 2023,
+    "price": 23000,
+    "discount": 9,
+    "fuel": "Diesel",
+    "mileage": "15 km/l",
+    "image": "/cars/c12.jpeg"
+  },
+  {
+    "id": 13,
+    "brand": "Jeep",
+    "model": "Compass",
+    "year": 2021,
+    "price": 28000,
+    "discount": 5,
+    "fuel": "Diesel",
+    "mileage": "14 km/l",
+    "image": "/cars/c13.jpeg"
+  },
+  {
+    "id": 14,
+    "brand": "Mahindra",
+    "model": "XUV700",
+    "year": 2023,
+    "price": 27000,
+    "discount": 8,
+    "fuel": "Diesel",
+    "mileage": "15 km/l",
+    "image": "/cars/c14.jpeg"
+  },
+  {
+    "id": 15,
+    "brand": "Mercedes",
+    "model": "C-Class",
+    "year": 2022,
+    "price": 45000,
+    "discount": 10,
+    "fuel": "Petrol",
+    "mileage": "12 km/l",
+    "image": "/cars/c15.jpeg"
+  },
+  {
+    "id": 16,
+    "brand": "BMW",
+    "model": "X1",
+    "year": 2023,
+    "price": 50000,
+    "discount": 7,
+    "fuel": "Diesel",
+    "mileage": "13 km/l",
+    "image": "/cars/c16.jpeg"
+  },
+  {
+    "id": 17,
+    "brand": "Audi",
+    "model": "Q3",
+    "year": 2022,
+    "price": 52000,
+    "discount": 6,
+    "fuel": "Petrol",
+    "mileage": "12 km/l",
+    "image": "/cars/c17.jpeg"
+  },
+  {
+    "id": 18,
+    "brand": "Jaguar",
+    "model": "XF",
+    "year": 2021,
+    "price": 60000,
+    "discount": 9,
+    "fuel": "Diesel",
+    "mileage": "11 km/l",
+    "image": "/cars/c18.jpeg"
+  },
+  {
+    "id": 19,
+    "brand": "Volvo",
+    "model": "XC40",
+    "year": 2022,
+    "price": 55000,
+    "discount": 7,
+    "fuel": "Petrol",
+    "mileage": "12 km/l",
+    "image": "/cars/c19.jpeg"
+  },
+  {
+    "id": 20,
+    "brand": "Lexus",
+    "model": "ES",
+    "year": 2023,
+    "price": 65000,
+    "discount": 8,
+    "fuel": "Hybrid",
+    "mileage": "15 km/l",
+    "image": "/cars/c20.jpeg"
+  }
+]
